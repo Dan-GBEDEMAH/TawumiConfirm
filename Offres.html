@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offres - TawumiConfirm</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages-style.css">
+
+
+</head>
+<body>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-content">
+                <div class="top-flex">
+                    <li>
+                        <a href=""><i class="fa-solid fa-envelope"></i>tawumi@gmail.com</a>
+                        <a href=""><i class="fa-solid fa-phone"></i>+22879768043</a>
+                    </li>
+                </div>
+                <div class="top-social">
+                    <ul>
+                        <li><a href="https://www.facebook.com/profile.php?id=61576033483462" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/kodjo-daniel-loïc-gbedemah-55a913371" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="header-main">
+        <div class="container">
+            <div class="logo"><img src="images/logo.png" alt=""></div>
+            <div class="head-search">
+                <form action="">
+                    <input type="text" placeholder="Recherche">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </form>
+            </div>
+            <div class="header-icons">
+                <ul>
+                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                    <li><a href=""><i class="fa-solid fa-cart-shopping"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container text-center">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Boutique.html">Boutique</a></li>
+                <li><a href="Nouveautes.html">Nouveautés</a></li>
+                <li><a href="Blogs.html">Blogs</a></li>
+                <li><a href="Offres.html" class="active">Offres</a></li>
+                <li><a href="About.html">À propos</a></li>
+                <li><a href="Contact.html">Contactez-nous</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Offer Banner -->
+    <section class="offer-banner">
+        <div class="container">
+            <h1>Offres Spéciales</h1>
+            <p>Découvrez nos meilleures offres et promotions du moment</p>
+        </div>
+    </section>
+
+    <!-- Offer Categories -->
+    <section class="py-5">
+        <div class="container">
+            <div class="offer-category">
+                <button class="category-btn active">Toutes les offres</button>
+                <button class="category-btn">Réductions</button>
+                <button class="category-btn">Produits gratuits</button>
+                <button class="category-btn">Offres limitées</button>
+                <button class="category-btn">Week-end</button>
+            </div>
+
+            <h2 class="section-title">Offres du Moment</h2>
+
+            <div class="row">
+                <!-- Offer 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge sale">-30%</span>
+                        <div class="offer-img">
+                            <img src="images/product-img.png" alt="Concombre">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Lot de Concombres Bio</h3>
+                            <div class="offer-price">
+                                <span class="current-price">150 Fcfa</span>
+                                <span class="old-price">220 Fcfa</span>
+                                <span class="discount-percent">-30%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">02</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">15</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">30</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">45</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge free">Gratuit</span>
+                        <div class="offer-img">
+                            <img src="images/orange_img.jpg" alt="Lait">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Achetez 2 panier d'orange, 1 Gratuit</h3>
+                            <div class="offer-price">
+                                <span class="current-price">420 Fcfa</span>
+                                <span class="old-price">530 Fcfa</span>
+                                <span class="discount-percent">-33%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">05</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">08</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">22</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">10</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge limited">Limité</span>
+                        <div class="offer-img">
+                            <img src="images/platin_img.jpg" alt="Mangue">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Banane platin Premium</h3>
+                            <div class="offer-price">
+                                <span class="current-price">580 Fcfa</span>
+                                <span class="old-price">650 Fcfa</span>
+                                <span class="discount-percent">-28%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">01</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">12</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">45</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">30</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge sale">-25%</span>
+                        <div class="offer-img">
+                            <img src="images/gombo_fs.jpg" alt="gombo">
+                        </div>
+                        <div class="offer-content">
+                            <h3>gombo Frais Local</h3>
+                            <div class="offer-price">
+                                <span class="current-price">280 Fcfa</span>
+                                <span class="old-price">380 Fcfa</span>
+                                <span class="discount-percent">-26%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">03</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">18</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">15</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">20</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge sale">-40%</span>
+                        <div class="offer-img">
+                            <img src="images/fruits_bracket.jpg" alt="Weekend">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Offre Week-end Spéciale</h3>
+                            <div class="offer-price">
+                                <span class="current-price">2500 Fcfa</span>
+                                <span class="old-price">5600 Fcfa</span>
+                                <span class="discount-percent">-40%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">00</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">12</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">30</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">00</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <span class="offer-badge free">2 achetés = 1 gratuit</span>
+                        <div class="offer-img">
+                            <img src="images/product-img-2.png" alt="Épinard">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Épinards Bio Frais</h3>
+                            <div class="offer-price">
+                                <span class="current-price">200 Fcfa</span>
+                                <span class="old-price">300 Fcfa</span>
+                                <span class="discount-percent">-33%</span>
+                            </div>
+                            <div class="offer-timer">
+                                <div class="timer-title">Offre valable jusqu'à :</div>
+                                <div class="timer-flex">
+                                    <div class="timer-box">
+                                        <div class="timer-value">07</div>
+                                        <div class="timer-label">JOURS</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">06</div>
+                                        <div class="timer-label">HEURES</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">45</div>
+                                        <div class="timer-label">MIN</div>
+                                    </div>
+                                    <div class="timer-box">
+                                        <div class="timer-value">15</div>
+                                        <div class="timer-label">SEC</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="cta-button">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekend Specials -->
+    <section class="weekend-sec py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="weekend-main" style="background: url(images/weekend-3-back.jpg);">
+                        <div class="weekend-text">
+                            <h5>Réduction du week-end 40%</h5>
+                            <h3>Mélange surprise de cacahuètes et pois chiches</h3>
+                            <div class="nav-btn mt-4"><a href="">Acheter maintenant</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="weekend-main" style="background: url(images/weekend-2-back.jpg);">
+                        <div class="weekend-text">
+                            <h5>Réduction du week-end 40%</h5>
+                            <h3>Cacahuètes salées</h3>
+                            <div class="nav-btn mt-4"><a href="">Acheter maintenant</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured-sec py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="featured-flex">
+                        <i class="fa-solid fa-box"></i>
+                        <p>Des produits frais tous les jours</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="featured-flex">
+                        <i class="fa-solid fa-truck"></i>
+                        <p>Livraison gratuite</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="featured-flex">
+                        <i class="fa-solid fa-percent"></i>
+                        <p>Meilleur prix du marché</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="featured-flex">
+                        <i class="fa-solid fa-box"></i>
+                        <p>Livraison en toute sécurité</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="footer-img">
+                        <img src="images/footer1.jpg" alt="">
+                        <p class="mt-2">TawumiConfirm est une plateforme de commerce en ligne qui valoriseles produits locaux togolais à travers un marché fiable et sécurisé.</p>
+                        <div class="footer-social">
+                            <ul>
+                                <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-links ps-5">
+                        <h4>Liens utiles</h4>
+                        <ul>
+                            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i>Accueil</a></li>
+                            <li><a href="Boutique.html"><i class="fa-solid fa-angle-right"></i>Boutique</a></li>
+                            <li><a href="Nouveautes.html"><i class="fa-solid fa-angle-right"></i>Nouveautés</a></li>
+                            <li><a href="Blogs.html"><i class="fa-solid fa-angle-right"></i>Blogs</a></li>
+                            <li><a href="Offres.html"><i class="fa-solid fa-angle-right"></i>Offres</a></li>
+                            <li><a href="#"><i class="fa-solid fa-angle-right"></i>À propos</a></li>
+                            <li><a href="#"><i class="fa-solid fa-angle-right"></i>Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-links">
+                        <h4>Clients</h4>
+                        <ul>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Expéditions</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Confidentialité</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Commande</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Retour</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Politiques</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Commandes</a></li>
+                            <li><a href=""><i class="fa-solid fa-angle-right"></i>Offres</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-cont">
+                        <h4>Contactez-nous</h4>
+                        <div class="footer-flex">
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <a href="">tawumi@gmail.com</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-phone"></i>
+                                    <a href="">+22879768043</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <a href="">123 Avenue commerce.</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyrights">
+                <p class="m-0">Droits d'auteur | TawumiConfirm | 2025 .</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
